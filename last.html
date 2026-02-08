@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Student Grade System</title>
+<style>
+body{font-family:Arial;background:#6deccc}
+.container{max-width:550px;margin:30px auto;background:#888;padding:20px;border-radius:8px}
+input,select,button{width:100%;padding:8px;margin:6px 0}
+button{background:#00805a;color:#fff;border:none;cursor:pointer}
+button:hover{background:#e9284f}
+.output{margin-top:10px;padding:15px;background:#777879;color: rgb(223, 41, 41);}
+ul{padding-left:15px}
+small{color:rgb(32, 22, 22);display:none}
+</style>
+</head>
+<body>
+
+<div class="container">
+<h2>Student Grade System</h2>
+
+<input type="text" id="studentName" placeholder="Full Name">
+
+<select id="subject">
+<option value="">Select Subject</option>
+<option>Networking</option>
+<option>English</option>
+<option>JavaScript</option>
+<option>Calculus</option>
+</select>
+
+<input type="number" id="marks" placeholder="Marks (0-100)">
+<small id="nameWarning">only you can use letters</small>
+<button id="addBtn">Add Student</button>
+<button id="averageBtn">Calculate Average</button>
+
+<div class="output" id="message"></div>
+
+<h4>Total Students: <span id="count">0</span></h4>
+<ul id="studentList"></ul>
+</div>
+
+<script src="gabi.js"></script>
+</body>
+</html>
